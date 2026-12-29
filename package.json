@@ -1,0 +1,34 @@
+{
+  "name": "samsung-music-pc",
+  "version": "1.0.0",
+  "description": "Samsung Music для ПК в стиле One UI",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable --publish never"
+  },
+  "build": {
+    "appId": "com.samsungmusic.pc",
+    "productName": "Samsung Music",
+    "asar": true,
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "index.html",
+      "icon.ico",
+      "icon.png",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "icon.ico",
+      "artifactName": "Samsung-Music-PC.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
